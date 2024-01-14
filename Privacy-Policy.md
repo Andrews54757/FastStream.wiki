@@ -5,7 +5,7 @@
 
 ### 2. All persistent data is stored locally.
 
-**Note:** [chrome.storage.local](https://developer.chrome.com/docs/extensions/reference/api/storage#property-local) is used for storing configurations. [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) is used for temporarily storing video fragments on non-chromium browsers only. IndexedDB is also used to store saved playback progress data when enabled in settings. This data is stored with a hashed video identifies (PBKDF2, 600000 iterations with 128 bit salt) [[See Code]](https://github.com/Andrews54757/FastStream/blob/f591fbc62de9115e205ae176db0bf0a832fee30e/chrome/player/modules/SecureMemory.mjs). 
+**Note:** [chrome.storage.local](https://developer.chrome.com/docs/extensions/reference/api/storage#property-local) is used for storing configurations. [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API) is used for temporarily storing video fragments on non-chromium browsers only. IndexedDB is also used to store saved playback progress data when enabled in settings. This data is stored with hashed video identifiers (PBKDF2, 600000 iterations with 128 bit salt) [[See Code]](https://github.com/Andrews54757/FastStream/blob/f591fbc62de9115e205ae176db0bf0a832fee30e/chrome/player/modules/SecureMemory.mjs). 
 
 ### 3. No servers
 
