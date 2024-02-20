@@ -77,7 +77,7 @@ url_8/193039199_mp4_h264_aac_fhd_7.m3u8
 ### Audio Configuration
 ![audiodiagram2](https://github.com/Andrews54757/FastStream/assets/13282284/02236ff2-0154-4c07-920b-b733aa58901a)
 
-The configuration file has the following format:
+The audio profile configuration file has the following format:
 
 ```json
 {
@@ -86,7 +86,20 @@ The configuration file has the following format:
   "profiles": [
     {
       "label": "Profile 1",
-      "equalizerNodes": [],
+      "equalizerNodes": [
+        {
+          "type": "highpass",
+          "frequency": 28.688841469013187,
+          "gainDb": 0,
+          "q": 1
+        },
+        {
+          "type": "peaking",
+          "frequency": 745.9482128053478,
+          "gainDb": 4.166666666666669,
+          "q": 1
+        }
+      ],
       "mixerChannels": [
         {
           "id": 0,
