@@ -75,7 +75,8 @@ url_8/193039199_mp4_h264_aac_fhd_7.m3u8
 ```
 
 ### Audio Configuration
-![Audio Network Flowchart](https://github.com/Andrews54757/FastStream/assets/13282284/984ec0ef-5262-42e2-bd9d-3ed1b950e70d)
+![Audio Network Diagram](https://github.com/Andrews54757/FastStream/assets/13282284/06781948-8502-4937-9afb-9875dee6a6c9)
+
 
 The audio profile configuration file has the following format:
 
