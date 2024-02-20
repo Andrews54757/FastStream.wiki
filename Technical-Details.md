@@ -77,3 +77,80 @@ url_8/193039199_mp4_h264_aac_fhd_7.m3u8
 ### Audio Configuration
 ![audiodiagram2](https://github.com/Andrews54757/FastStream/assets/13282284/02236ff2-0154-4c07-920b-b733aa58901a)
 
+The configuration file has the following format:
+
+```json
+{
+  "type": "audioProfile",
+  "version": 1,
+  "profiles": [
+    {
+      "label": "Profile 1",
+      "equalizerNodes": [],
+      "mixerChannels": [
+        {
+          "id": 0,
+          "gain": 1,
+          "muted": false,
+          "solo": false
+        },
+        {
+          "id": 1,
+          "gain": 1,
+          "muted": false,
+          "solo": false
+        },
+        {
+          "id": 2,
+          "gain": 1,
+          "muted": false,
+          "solo": false
+        },
+        {
+          "id": 3,
+          "gain": 1,
+          "muted": false,
+          "solo": false
+        },
+        {
+          "id": 4,
+          "gain": 1,
+          "muted": false,
+          "solo": false
+        },
+        {
+          "id": 5,
+          "gain": 1,
+          "muted": false,
+          "solo": false
+        },
+        {
+          "id": "master",
+          "gain": 1,
+          "muted": false,
+          "solo": false
+        }
+      ],
+      "compressor": {
+        "enabled": false,
+        "attack": 0.003,
+        "knee": 30,
+        "ratio": 12,
+        "release": 0.25,
+        "threshold": -24,
+        "gain": 1
+      },
+      "crosstalk": {
+        "enabled": false,
+        "decaygain": -370,
+        "colorgain": 5,
+        "microdelay": 89,
+        "lowbypass": 250,
+        "highbypass": 5000,
+        "speakerdistance": 25,
+        "headdistance": 70
+      }
+    }
+  ]
+}
+```
