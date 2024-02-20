@@ -73,3 +73,7 @@ url_6/193039199_mp4_h264_aac_hq_7.m3u8
 #EXT-X-STREAM-INF:PROGRAM-ID=1,BANDWIDTH=6221600,CODECS="mp4a.40.2,avc1.640028",RESOLUTION=1920x1080,NAME="1080"
 url_8/193039199_mp4_h264_aac_fhd_7.m3u8
 ```
+
+### Audio Configuration
+![audiodiagram2](https://github.com/Andrews54757/FastStream/assets/13282284/02236ff2-0154-4c07-920b-b733aa58901a)
+
