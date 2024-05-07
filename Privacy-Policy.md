@@ -1,7 +1,7 @@
 ## FastStream does not collect any data of any kind.
 
 ### 1. There is no telemetry.
-**Tip:** Google and Mozilla may still track what extensions you use if you install from their stores. While the risk of Google/Mozilla leaking harmful data is low, FastStream developers recommends manual installation for maximum privacy and security.
+**Tip:** Google and Mozilla may still track what extensions you use if you install from their stores. While the risk of Google/Mozilla leaking harmful data is low, FastStream developers recommend manual installation for maximum privacy and security.
 
 ### 2. All persistent data is stored locally.
 
