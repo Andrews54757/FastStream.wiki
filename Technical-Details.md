@@ -75,7 +75,7 @@ url_8/193039199_mp4_h264_aac_fhd_7.m3u8
 ```
 
 ### Audio Configuration
-![audio network diagram](https://github.com/Andrews54757/FastStream/assets/13282284/eca5ff3a-8e1e-4320-9988-3277fc1bd31c)
+![audio network diagram](https://github.com/user-attachments/assets/5b370b36-b49d-4f8b-b199-5081b0ae00c7)
 
 The audio profile configuration file has the following format:
 
@@ -140,8 +140,7 @@ The audio profile configuration file has the following format:
         {
           "id": "master",
           "gain": 1,
-          "muted": false,
-          "solo": false
+          "mono": false
         }
       ],
       "compressor": {
