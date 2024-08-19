@@ -86,71 +86,125 @@ The audio profile configuration file has the following format:
   "profiles": [
     {
       "label": "Profile 1",
-      "equalizerNodes": [
-        {
-          "type": "highpass",
-          "frequency": 28.688841469013187,
-          "gainDb": 0,
-          "q": 1
-        },
-        {
-          "type": "peaking",
-          "frequency": 745.9482128053478,
-          "gainDb": 4.166666666666669,
-          "q": 1
-        }
-      ],
-      "mixerChannels": [
+      "channels": [
         {
           "id": 0,
           "gain": 1,
           "muted": false,
-          "solo": false
+          "solo": false,
+          "equalizerNodes": [],
+          "compressor": {
+            "enabled": false,
+            "attack": 0.003,
+            "knee": 30,
+            "ratio": 12,
+            "release": 0.25,
+            "threshold": -24,
+            "gain": 1
+          }
         },
         {
           "id": 1,
           "gain": 1,
           "muted": false,
-          "solo": false
+          "solo": false,
+          "equalizerNodes": [],
+          "compressor": {
+            "enabled": false,
+            "attack": 0.003,
+            "knee": 30,
+            "ratio": 12,
+            "release": 0.25,
+            "threshold": -24,
+            "gain": 1
+          }
         },
         {
           "id": 2,
           "gain": 1,
           "muted": false,
-          "solo": false
+          "solo": false,
+          "equalizerNodes": [],
+          "compressor": {
+            "enabled": false,
+            "attack": 0.003,
+            "knee": 30,
+            "ratio": 12,
+            "release": 0.25,
+            "threshold": -24,
+            "gain": 1
+          }
         },
         {
           "id": 3,
           "gain": 1,
           "muted": false,
-          "solo": false
+          "solo": false,
+          "equalizerNodes": [],
+          "compressor": {
+            "enabled": false,
+            "attack": 0.003,
+            "knee": 30,
+            "ratio": 12,
+            "release": 0.25,
+            "threshold": -24,
+            "gain": 1
+          }
         },
         {
           "id": 4,
           "gain": 1,
           "muted": false,
-          "solo": false
+          "solo": false,
+          "equalizerNodes": [],
+          "compressor": {
+            "enabled": false,
+            "attack": 0.003,
+            "knee": 30,
+            "ratio": 12,
+            "release": 0.25,
+            "threshold": -24,
+            "gain": 1
+          }
         },
         {
           "id": 5,
           "gain": 1,
           "muted": false,
-          "solo": false
-        },
-        {
-          "id": "master",
-          "gain": 1,
-          "mono": false
+          "solo": false,
+          "equalizerNodes": [],
+          "compressor": {
+            "enabled": false,
+            "attack": 0.003,
+            "knee": 30,
+            "ratio": 12,
+            "release": 0.25,
+            "threshold": -24,
+            "gain": 1
+          }
         }
       ],
-      "compressor": {
-        "enabled": false,
-        "attack": 0.003,
-        "knee": 30,
-        "ratio": 12,
-        "release": 0.25,
-        "threshold": -24,
-        "gain": 1
+      "master": {
+        "id": "master",
+        "gain": 1,
+        "mono": false,
+        "equalizerNodes": [
+          {
+            "type": "peaking",
+            "frequency": 190.4054190990115,
+            "gainDb": 4.307692307692307,
+            "q": 1
+          }
+        ],
+        "compressor": {
+          "enabled": false,
+          "attack": 0.003,
+          "knee": 30,
+          "ratio": 12,
+          "release": 0.25,
+          "threshold": -24,
+          "gain": 1
+        }
       },
       "crosstalk": {
         "enabled": false,
