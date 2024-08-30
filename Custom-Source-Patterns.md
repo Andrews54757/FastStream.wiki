@@ -1,10 +1,10 @@
 ## The Problem
 
-FastStream can only detect video sources by inspecting network traffic for URLS that end in specific file extensions, such as .mp4, .m3u8, and .mpd. When websites don't include file extensions in the URL, FastStream is unable to detect video sources automatically. Solving this issue will necessitate having a list of hardcoded URL patterns for specific websites. Such a list will require constant maintenance and updates as websites change, it would be akin to Adblock filter lists. I'm not in a position to spend all my time doing that, so this option is not feasible for FastStream.
+FastStream can only detect video sources by inspecting network traffic for URLS that end in specific file extensions, such as .mp4, .m3u8, and .mpd. When websites don't include file extensions in the URL, FastStream is unable to detect video sources automatically. Solving this issue will necessitate having a list of hardcoded URL patterns for specific websites. Such a list will require constant maintenance and updates as websites change, it would be akin to Adblock filter lists. But I'm not in a position to spend all my time doing that, so this option is not feasible for FastStream.
 
 ## The Solution
 
-The solution is to allow the user (you) to define custom source url patterns that are used to guide FastStream's source detection algorithm. These are set in the extension options/settings page. The format is as follows
+FastStream allows the user (you) to define custom source url patterns that are used to guide FastStream's source detection algorithm. These are set in the extension options/settings page. The format is as follows
 ```
 # This is a comment
 // This is also a comment
