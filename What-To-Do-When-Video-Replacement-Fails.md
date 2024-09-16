@@ -20,6 +20,8 @@ You may have to play the video for FastStream to detect the source.
 
 ### Step 3. Go back to the new tab player, and open the sources browser. Play a source!
 
+For HLS/DASH streams, the last one is usually the one that contains multiple streaming qualities.
+
 <img width="500" src="https://github.com/user-attachments/assets/baae94ac-40c0-44b2-a7dd-44ed1add332b">
 
 
