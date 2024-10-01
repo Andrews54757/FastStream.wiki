@@ -41,7 +41,7 @@ The specific license to be used will be determined in the near future. We are cu
 
 If you see a violation of FastStream's license, please report it to us at [andrews54757@gmail.com](mailto:andrews54757@gmail.com). Or you can make an issue request on the GitHub repository. We will take action to protect the FastStream community from abuse. Please note however, that we will NOT be taking action against users who have modified or forked FastStream for their own personal use. We will only take action against those who are violating the license in bad faith.
 
-## Transparancy
+## Transparency
 
 To ensure that we are transparent with our users, we will list all violations of the license which we have taken action against on this page.
 
