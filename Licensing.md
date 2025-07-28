@@ -45,6 +45,6 @@ If you see a violation of FastStream's license, please report it to us at [andre
 
 To ensure that we are transparent with our users, we will list all violations of the license which we have taken action against on this page.
 
-### License enforcement actions as of September 2024
+### License enforcement actions as of Jul 2025
 
-* None :)
+* Jul 28 2025: Sent email to https://m3u8.dev/ 's developer regarding improper use of FastStream's code 
