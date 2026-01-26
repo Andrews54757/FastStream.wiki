@@ -11,4 +11,4 @@ Note: if your chrome version is older than V138, you will need to turn on develo
 <img alt="image" src="https://github.com/user-attachments/assets/6c3a42f4-af55-4a02-acc4-4d20b61cb9b0" />
 
 ## For Firefox
-FastStream will automatically ask you for permission when you open a Youtube video with it for the first time. You just need to approve it and it will work after you reload the page.
+Unfortunately, it doesn't work on Firefox for some reason. Will fix soontm.
