@@ -8,7 +8,7 @@ Note: if your chrome version is older than V138, you will need to turn on develo
 1. Go to `chrome://extensions/` and click "Details" for the FastStream extension
 2. Turn on "Allow User Scripts"
 
-<img width="1358" height="182" alt="image" src="https://github.com/user-attachments/assets/6c3a42f4-af55-4a02-acc4-4d20b61cb9b0" />
+<img alt="image" src="https://github.com/user-attachments/assets/6c3a42f4-af55-4a02-acc4-4d20b61cb9b0" />
 
 ## For Firefox
 FastStream will automatically ask you for permission when you open a Youtube video with it for the first time.
